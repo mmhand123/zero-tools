@@ -4,7 +4,8 @@
   "type": "module",
   "private": true,
   "scripts": {
-    "generate": "drizzle-kit generate"
+    "generate": "drizzle-kit generate",
+    "test": "PGLITE_DRIZZLE_TEST_MIGRATIONS_DIR='./drizzle' bun test"
   },
   "devDependencies": {
     "@types/bun": "latest",
