@@ -1,2 +1,3 @@
 [test]
 preload = ["./src/setup.ts"]
+env-file = [".env.test"]
