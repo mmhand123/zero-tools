@@ -1,10 +1,11 @@
 {
-  "name": "pglite-drizzle-testing",
+  "name": "@zero-tools/pglite-drizzle-testing",
   "module": "index.ts",
   "type": "module",
   "private": true,
   "scripts": {
-    "generate": "drizzle-kit generate"
+    "generate": "drizzle-kit generate",
+    "test": "bun test"
   },
   "devDependencies": {
     "@types/bun": "latest",
