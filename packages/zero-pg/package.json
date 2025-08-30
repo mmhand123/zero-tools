@@ -4,6 +4,7 @@
   "type": "module",
   "private": true,
   "scripts": {
+    "dev": "bun ./src/cli/index.ts",
     "generate": "drizzle-kit generate",
     "test": "bun test"
   },
@@ -16,6 +17,8 @@
     "typescript": "^5"
   },
   "dependencies": {
+    "@effect/cli": "0.69.2",
+    "@effect/platform-bun": "0.79.0",
     "@electric-sql/pglite": "^0.3.7",
     "dotenv": "^17.2.1",
     "drizzle-orm": "^0.44.5"
